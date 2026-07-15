@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Resume Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>AI Resume Screening System</h2>
+
+</nav>
+
+<h1>Candidate Dashboard</h1>
+
+<div class="card">
+
+<table border="1" width="100%" cellpadding="10">
+
+<tr>
+
+<th>Name</th>
+
+<th>Email</th>
+
+<th>Phone</th>
+
+<th>Skills</th>
+
+<th>Experience</th>
+
+<th>AI Score</th>
+
+<th>Resume</th>
+
+</tr>
+
+{% for resume in resumes %}
+
+<tr>
+
+<td>{{ resume.name }}</td>
+
+<td>{{ resume.email }}</td>
+
+<td>{{ resume.phone }}</td>
+
+<td>{{ resume.skills }}</td>
+
+<td>{{ resume.experience }}</td>
+
+<td>{{ resume.score }}</td>
+
+<td>{{ resume.resume }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/upload">
+
+<button>
+
+Upload Another Resume
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>

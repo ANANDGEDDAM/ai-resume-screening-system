@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Upload Resume</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+<h2>AI Resume Screening System</h2>
+</nav>
+
+<h1>Upload Resume</h1>
+
+<div class="card">
+
+<form method="POST" enctype="multipart/form-data">
+
+<label>Candidate Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Phone Number</label>
+<input type="text" name="phone">
+
+<label>Skills (comma separated)</label>
+<input type="text" name="skills">
+
+<label>Experience (Years)</label>
+<input type="text" name="experience">
+
+<label>Upload Resume (PDF/DOCX)</label>
+<input type="file" name="resume">
+
+<br><br>
+
+<button type="submit">
+
+Upload Resume
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
